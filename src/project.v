@@ -21,7 +21,7 @@ module tt_um_ccattuto_conway (
 // All output pins must be assigned. If not used, assign to 0.
 assign uo_out[3:1] = 0;
 assign uo_out[7:5] = 0;
-assign uio_oe  = 8'b1;
+assign uio_oe  = 8'hff;
 
 // UART signals
 wire uart_rx, uart_tx;
